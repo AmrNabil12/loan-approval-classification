@@ -1,0 +1,60 @@
+# ---------------------------
+# Python bytecode / caches
+# ---------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+
+# ---------------------------
+# Virtual environments
+# ---------------------------
+.venv/
+venv/
+env/
+ENV/
+
+# ---------------------------
+# Build / packaging artifacts
+# ---------------------------
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# ---------------------------
+# Test / coverage artifacts
+# ---------------------------
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# ---------------------------
+# Jupyter / notebooks
+# ---------------------------
+.ipynb_checkpoints/
+
+# ---------------------------
+# IDE / editor files
+# ---------------------------
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ---------------------------
+# Logs / OS files
+# ---------------------------
+*.log
+Thumbs.db
+.DS_Store
+
+# ---------------------------
+# ML / project-specific artifacts
+# ---------------------------
+mlruns/
+results_loan_pipeline/
+*.joblib
+
+# Keep docs and code tracked, ignore generated binary report if re-created
+*.pdf
